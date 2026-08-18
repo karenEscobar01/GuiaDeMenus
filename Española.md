@@ -2,3 +2,10 @@
 
 ## DESCRIPCION  
 Los platillos españoles son reconcoidos por sus inigualables sabores , que destacan por el uso de aceite de oliva , verduras frescas , carnes y productos del mar.
+
+## PLATOS PRINCIPALES 
+1. Paella Valenciana 
+2. Toryilla de patatas 
+3. gazpacho
+4. jamon iberico 
+
