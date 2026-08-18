@@ -10,3 +10,9 @@ La comida china es una de las más ricas y antiguas del mundo ya que es un comid
 4. Sopa de wonton: Caldo de pastas con carne o camaron 
 5. Lumpia : rollito frito relleno de verdura, raices y carne 
 
+## BEBIDAS 
+1. gaseosas 
+2. Agua con limon 
+3. jugos Naturales 
+
+
