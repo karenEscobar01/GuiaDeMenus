@@ -14,3 +14,10 @@ La comida mexica es principalmente reconocida por su inigualable toque de picant
  2. seviche de mango con camarones picantes
  3. Quesadillas
  4. Burritos de res o de cerdo 
+
+ ## BEBIDAS TIPICAS 
+1. Mangonada 
+2. Agua de tamarindo 
+3. Agua de jamaica
+4. Agua de orchata 
+5. Micheladas 
