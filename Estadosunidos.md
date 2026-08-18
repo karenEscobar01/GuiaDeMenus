@@ -8,3 +8,9 @@ la comida de EUSD se caracterizapor ser comida de rapido acceso
 2. Banderillas 
 3. Hamburguesa
 4. Patatas fritas 
+
+## BEBIDAS 
+1. Gaseosas 
+2. capuchino
+3. malteadas de helado
+4. aguas aromaticas 
