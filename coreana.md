@@ -16,3 +16,9 @@ los ramens a continuacion se clacifican por una escala de picante del 1 al 5 , d
 2. BBQ , cortes de fino lomo de cerdo , listos para azar consus respectivos acompañantes
 3. Arroz frito 
 4. kinchi 
+
+## BEBIDAS TIPICAS
+1. cerveza artesanal 
+2. sonju
+3. caffes frios
+4. refrescos 
