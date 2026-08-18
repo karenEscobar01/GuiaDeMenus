@@ -21,3 +21,10 @@ La comida mexica es principalmente reconocida por su inigualable toque de picant
 3. Agua de jamaica
 4. Agua de orchata 
 5. Micheladas 
+
+## PASABOCAS CONOCIDOS 
+Estos son algunos de los pasabocas reconcidos en mexico:
+1. Elotes
+2. Nachos picantes 
+3. paletas de tajin 
+4. el chamoi 
