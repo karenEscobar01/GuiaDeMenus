@@ -10,4 +10,12 @@ La comida colombiana es famosa por su varidad de ingredientes y su gran sabor , 
 4. Sopa de menudencias 
 5. Huevos pericos con arepa y chocolate 
 
+## BEBIDAS RECOMENDADAS 
+1. Guarapo 
+2. Masato 
+3. El refajo 
+4. Pony malta con leche 
+5. La chicha 
+6. Limonada de panela 
+
 
