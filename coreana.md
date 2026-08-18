@@ -22,3 +22,9 @@ los ramens a continuacion se clacifican por una escala de picante del 1 al 5 , d
 2. sonju
 3. caffes frios
 4. refrescos 
+
+## POSTRES 
+1. chabssaltteok : bollitas rellenas de crema y fruta 
+2. Tiramisú: oblea , chocolate , limon 
+3. Pan coreano 
+4. NY Roll con Helado 
