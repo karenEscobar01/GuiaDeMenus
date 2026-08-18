@@ -9,3 +9,10 @@ Los platillos españoles son reconcoidos por sus inigualables sabores , que dest
 3. gazpacho
 4. jamon iberico 
 
+## BEBIDAS 
+1. malteada chocolate
+2. malteada de helado
+3. agua yerba buena 
+4. variedad de cafes.
+
+
