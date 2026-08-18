@@ -15,4 +15,7 @@ La comida china es una de las más ricas y antiguas del mundo ya que es un comid
 2. Agua con limon 
 3. jugos Naturales 
 
+## PASABOCAS TIPICOS 
+El principal pasabocas de la comida de china son los insectos fritos la eleccion se deja en manos del cliente , dependiendo del insecto de su preferencia 
+
 
