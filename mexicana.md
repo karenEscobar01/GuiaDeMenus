@@ -3,3 +3,14 @@
 ## DESCRIPCIÓN 
 La comida mexica es principalmente reconocida por su inigualable toque de picante en todas sus comidas y por sus deliciosas aguas.
 
+## PLATOS PRINCIPALES 
+ ** ENTRADAS **:
+ 1. Nachos con guacamole 
+ 2. chorizo caramelizados 
+ 3. mini tacos 
+
+ ** PLATOS FUERTES *:
+ 1. 3 Tacos de Birria con su respetivo caldito 
+ 2. seviche de mango con camarones picantes
+ 3. Quesadillas
+ 4. Burritos de res o de cerdo 
