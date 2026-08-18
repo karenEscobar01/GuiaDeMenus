@@ -18,4 +18,11 @@ La comida colombiana es famosa por su varidad de ingredientes y su gran sabor , 
 5. La chicha 
 6. Limonada de panela 
 
+## POSTRES O PASABOCAS TIPICOS 
+1. Oblea 
+2. Raspado 
+3. bocadillo con queso 
+4. salchicon con limos 
+5. tajadas de maduro con queso  
+
 
